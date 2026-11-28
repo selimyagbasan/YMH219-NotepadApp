@@ -1,0 +1,27 @@
+## Visual Studio / .NET
+.vs/
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+*.pdb
+*.cache
+*.log
+TestResults/
+.idea/
+.vscode/
+
+## NuGet
+*.nupkg
+packages/
+
+## Uygulama verisi (yanlışlıkla eklenmesin)
+notlar.json
+*.bozuk-*
+*.tmp
