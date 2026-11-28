@@ -43,9 +43,7 @@ Notlar `%AppData%\YMH219-NotepadApp\notlar.json` dosyasında saklanır (Yardım 
 Katmanlar ayrıdır: arayüz (`UI`) veri işlemlerini yalnızca `NotDeposu` üzerinden yapar.
 
 ## Ekran Görüntüleri
-> `screenshots/` klasörüne kendi ekran görüntülerinizi ekleyip aşağıdaki bağlantıları güncelleyin.
-
-![Ana ekran] ![alt text](<Ekran görüntüsü 2026-11-29 013911.png>)
+![alt text](<Ekran görüntüsü 2026-11-29 013911.png>)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Düz metin düzenleyici kullanılır (RichTextBox ile biçimlendirme yoktur).
